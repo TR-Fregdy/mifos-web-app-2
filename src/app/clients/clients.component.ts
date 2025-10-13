@@ -63,8 +63,8 @@ export class ClientsComponent implements OnInit {
     'displayName',
     'accountNumber',
     'externalId',
-    'status',
-    'officeName'
+    'officeName',
+    'status'
   ];
   dataSource: MatTableDataSource<any> = new MatTableDataSource();
 
